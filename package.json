@@ -1,0 +1,1 @@
+{"description":"A one-line excuse for being late to work — make.fun bounty entry","license":"MIT","main":"generator.js","name":"bounty-late-work-1225","private":true,"scripts":{"generate":"node generator.js","start":"node main.ts"},"type":"module","version":"1.0.0"}
